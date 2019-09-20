@@ -1,13 +1,3 @@
-# Table of Contents
-* [`reformat_asc/`](#-reformat-asc--)
-* [`copy_question_acc/`](#-copy-question-acc--)
-* [`copy_Scripter2/`](#-copy-scripter2--)
-* [`copy_make_cnt/`](#-copy-make-cnt--)
-* [`copy_fix_align/`](#-copy-fix-align--)
-* [`copy_Robodoc/`](#-copy-robodoc--)
-* [`copy_dataanal_714`](#-copy-dataanal-714-)
-* [`eyedry/`](#-eyedry--)
-
 # `reformat_asc/`
 * Contains an original python script that reformats a single ExperimentBuilder .asc data file into one that's compatible with UMass-Amherst analysis software, which will be required to analyze our data.
 * All blunders are mine
