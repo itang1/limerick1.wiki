@@ -1,3 +1,13 @@
+# Table of Contents
+* [`reformat_asc/`](#-reformat-asc--)
+* [`copy_question_acc/`](#-copy-question-acc--)
+* [`copy_Scripter2/`](#-copy-scripter2--)
+* [`copy_make_cnt/`](#-copy-make-cnt--)
+* [`copy_fix_align/`](#-copy-fix-align--)
+* [`copy_Robodoc/`](#-copy-robodoc--)
+* [`copy_dataanal_714`](#-copy-dataanal-714-)
+* [`eyedry/`](#-eyedry--)
+
 # `reformat_asc/`
 * Contains an original python script that reformats a single ExperimentBuilder .asc data file into one that's compatible with UMass-Amherst analysis software, which will be required to analyze our data.
 * All blunders are mine
@@ -47,6 +57,7 @@
         * the rest of the parameters to the fix_align() function; see CohenBRM.pdf for details on how to set each of them
     * Added a single line at the very end that calls the given fix_align() function
 * Suggestion for running `fix_align.R`: do not use the option to save trial plots as .tiff unless you need them, as they will likely take up the rest of your computer's hard drive space or more, and the program already takes a while to run without it. That is, I suggest setting `save_trial_plots=FALSE`.
+* `fix_align_visualization.pdf`: a visualization of what fix_align.R does with eyetracking fixations (warning: very large file)
 
 # `copy_Robodoc/`
 * Created by the UMass-Amherst Eyetracking Lab. See the official documentation within this subfolder for details.
@@ -72,3 +83,9 @@
 * Contains the analysis software that we use.
 * Created by the UMass-Amherst Eyetracking Lab. See the official documentation within the `copy_dataanal_714` folder for details.
 * Instructions for analysis are written in the [Usage section of the repo's README](https://github.com/itang1/limerick1/blob/master/README.md#usage).
+
+# `edit_cond.py`
+* slightly tweaks the original eyedry output such that we can use it; see [eyedry section of the wiki](Contents-of-data#-eyedry--) for more info.
+
+# `runall.py`
+* runs the entire pipeline of generating data analysis files
